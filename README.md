@@ -2,7 +2,7 @@
 
 Laboratorium interaktif untuk memahami **Array, Linked List, Stack, Queue, Tree (Binary Search Tree), dan Graph**: apa itu, **kenapa diciptakan**, bagaimana cara kerjanya langkah demi langkah, dan **mana yang paling cepat** untuk operasi Add, Insert, Delete, dan Search.
 
-🔗 **Coba langsung:** https://syifaproject.github.io/Simulasi-6-Struktur-Data/
+ 🔗 **Coba langsung:** https://syifaproject.github.io/6-Struktur-Data-Simulasi/
 
 ![Tampilan Ikhtisar](preview.png)
 
